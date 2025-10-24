@@ -1,0 +1,261 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BDB22EC5-D85D-4521-9F39-110AAC2A82AB}|PorcelainInventoryApp\\PorcelainInventoryApp.csproj|c:\\users\\playz\\downloads\\porcelaininventoryapp--may20\\porcelaininventoryapp\\porcelaininventoryapp\\commands\\asyncrelaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDB22EC5-D85D-4521-9F39-110AAC2A82AB}|PorcelainInventoryApp\\PorcelainInventoryApp.csproj|solutionrelative:porcelaininventoryapp\\commands\\asyncrelaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDB22EC5-D85D-4521-9F39-110AAC2A82AB}|PorcelainInventoryApp\\PorcelainInventoryApp.csproj|c:\\users\\playz\\downloads\\porcelaininventoryapp--may20\\porcelaininventoryapp\\porcelaininventoryapp\\converters\\bytearraytoimageconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDB22EC5-D85D-4521-9F39-110AAC2A82AB}|PorcelainInventoryApp\\PorcelainInventoryApp.csproj|solutionrelative:porcelaininventoryapp\\converters\\bytearraytoimageconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDB22EC5-D85D-4521-9F39-110AAC2A82AB}|PorcelainInventoryApp\\PorcelainInventoryApp.csproj|c:\\users\\playz\\downloads\\porcelaininventoryapp--may20\\porcelaininventoryapp\\porcelaininventoryapp\\viewmodels\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDB22EC5-D85D-4521-9F39-110AAC2A82AB}|PorcelainInventoryApp\\PorcelainInventoryApp.csproj|solutionrelative:porcelaininventoryapp\\viewmodels\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDB22EC5-D85D-4521-9F39-110AAC2A82AB}|PorcelainInventoryApp\\PorcelainInventoryApp.csproj|c:\\users\\playz\\downloads\\porcelaininventoryapp--may20\\porcelaininventoryapp\\porcelaininventoryapp\\views\\productcontrol.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDB22EC5-D85D-4521-9F39-110AAC2A82AB}|PorcelainInventoryApp\\PorcelainInventoryApp.csproj|solutionrelative:porcelaininventoryapp\\views\\productcontrol.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDB22EC5-D85D-4521-9F39-110AAC2A82AB}|PorcelainInventoryApp\\PorcelainInventoryApp.csproj|c:\\users\\playz\\downloads\\porcelaininventoryapp--may20\\porcelaininventoryapp\\porcelaininventoryapp\\views\\productcontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BDB22EC5-D85D-4521-9F39-110AAC2A82AB}|PorcelainInventoryApp\\PorcelainInventoryApp.csproj|solutionrelative:porcelaininventoryapp\\views\\productcontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D073CD7-C66E-4D7A-8905-9268338C7825}|Infrastructure\\Infrastructure.csproj|c:\\users\\playz\\downloads\\porcelaininventoryapp--may20\\porcelaininventoryapp\\infrastructure\\repositories\\invoicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D073CD7-C66E-4D7A-8905-9268338C7825}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\invoicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D073CD7-C66E-4D7A-8905-9268338C7825}|Infrastructure\\Infrastructure.csproj|c:\\users\\playz\\downloads\\porcelaininventoryapp--may20\\porcelaininventoryapp\\infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D073CD7-C66E-4D7A-8905-9268338C7825}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D073CD7-C66E-4D7A-8905-9268338C7825}|Infrastructure\\Infrastructure.csproj|c:\\users\\playz\\downloads\\porcelaininventoryapp--may20\\porcelaininventoryapp\\infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D073CD7-C66E-4D7A-8905-9268338C7825}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D073CD7-C66E-4D7A-8905-9268338C7825}|Infrastructure\\Infrastructure.csproj|c:\\users\\playz\\downloads\\porcelaininventoryapp--may20\\porcelaininventoryapp\\infrastructure\\migrations\\20250520105927_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D073CD7-C66E-4D7A-8905-9268338C7825}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\migrations\\20250520105927_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1346ACCB-7037-4149-B664-A8EF5DD49391}|Domain\\Domain.csproj|c:\\users\\playz\\downloads\\porcelaininventoryapp--may20\\porcelaininventoryapp\\domain\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1346ACCB-7037-4149-B664-A8EF5DD49391}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1346ACCB-7037-4149-B664-A8EF5DD49391}|Domain\\Domain.csproj|c:\\users\\playz\\downloads\\porcelaininventoryapp--may20\\porcelaininventoryapp\\domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1346ACCB-7037-4149-B664-A8EF5DD49391}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48BE43FF-E8CD-4944-9F6C-E5FB711C93D9}|AppService\\AppService.csproj|c:\\users\\playz\\downloads\\porcelaininventoryapp--may20\\porcelaininventoryapp\\appservice\\services\\invoiceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48BE43FF-E8CD-4944-9F6C-E5FB711C93D9}|AppService\\AppService.csproj|solutionrelative:appservice\\services\\invoiceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48BE43FF-E8CD-4944-9F6C-E5FB711C93D9}|AppService\\AppService.csproj|c:\\users\\playz\\downloads\\porcelaininventoryapp--may20\\porcelaininventoryapp\\appservice\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48BE43FF-E8CD-4944-9F6C-E5FB711C93D9}|AppService\\AppService.csproj|solutionrelative:appservice\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48BE43FF-E8CD-4944-9F6C-E5FB711C93D9}|AppService\\AppService.csproj|c:\\users\\playz\\downloads\\porcelaininventoryapp--may20\\porcelaininventoryapp\\appservice\\interfaces\\repository\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48BE43FF-E8CD-4944-9F6C-E5FB711C93D9}|AppService\\AppService.csproj|solutionrelative:appservice\\interfaces\\repository\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AsyncRelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\PorcelainInventoryApp\\Commands\\AsyncRelayCommand.cs",
+              "RelativeDocumentMoniker": "PorcelainInventoryApp\\Commands\\AsyncRelayCommand.cs",
+              "ToolTip": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\PorcelainInventoryApp\\Commands\\AsyncRelayCommand.cs",
+              "RelativeToolTip": "PorcelainInventoryApp\\Commands\\AsyncRelayCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T07:27:01.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ByteArrayToImageConverter.cs",
+              "DocumentMoniker": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\PorcelainInventoryApp\\Converters\\ByteArrayToImageConverter.cs",
+              "RelativeDocumentMoniker": "PorcelainInventoryApp\\Converters\\ByteArrayToImageConverter.cs",
+              "ToolTip": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\PorcelainInventoryApp\\Converters\\ByteArrayToImageConverter.cs",
+              "RelativeToolTip": "PorcelainInventoryApp\\Converters\\ByteArrayToImageConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T07:27:00.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\PorcelainInventoryApp\\ViewModels\\ProductViewModel.cs",
+              "RelativeDocumentMoniker": "PorcelainInventoryApp\\ViewModels\\ProductViewModel.cs",
+              "ToolTip": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\PorcelainInventoryApp\\ViewModels\\ProductViewModel.cs",
+              "RelativeToolTip": "PorcelainInventoryApp\\ViewModels\\ProductViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T07:26:52.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductControl.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\PorcelainInventoryApp\\Views\\ProductControl.xaml.cs",
+              "RelativeDocumentMoniker": "PorcelainInventoryApp\\Views\\ProductControl.xaml.cs",
+              "ToolTip": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\PorcelainInventoryApp\\Views\\ProductControl.xaml.cs",
+              "RelativeToolTip": "PorcelainInventoryApp\\Views\\ProductControl.xaml.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T07:26:45.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductControl.xaml",
+              "DocumentMoniker": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\PorcelainInventoryApp\\Views\\ProductControl.xaml",
+              "RelativeDocumentMoniker": "PorcelainInventoryApp\\Views\\ProductControl.xaml",
+              "ToolTip": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\PorcelainInventoryApp\\Views\\ProductControl.xaml",
+              "RelativeToolTip": "PorcelainInventoryApp\\Views\\ProductControl.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-23T07:26:30.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InvoiceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\Infrastructure\\Repositories\\InvoiceRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\InvoiceRepository.cs",
+              "ToolTip": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\Infrastructure\\Repositories\\InvoiceRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\InvoiceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T07:26:12.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T07:26:11.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T07:26:07.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20250520105927_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\Infrastructure\\Migrations\\20250520105927_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Migrations\\20250520105927_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\Infrastructure\\Migrations\\20250520105927_InitialCreate.cs",
+              "RelativeToolTip": "Infrastructure\\Migrations\\20250520105927_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T07:26:05.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\Domain\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\Domain\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T07:25:58.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "Domain\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T07:25:53.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "InvoiceService.cs",
+              "DocumentMoniker": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\AppService\\Services\\InvoiceService.cs",
+              "RelativeDocumentMoniker": "AppService\\Services\\InvoiceService.cs",
+              "ToolTip": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\AppService\\Services\\InvoiceService.cs",
+              "RelativeToolTip": "AppService\\Services\\InvoiceService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T07:25:38.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\AppService\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "AppService\\Interfaces\\IProductService.cs",
+              "ToolTip": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\AppService\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "AppService\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T07:25:31.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\AppService\\Interfaces\\Repository\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "AppService\\Interfaces\\Repository\\ICategoryRepository.cs",
+              "ToolTip": "C:\\Users\\playz\\Downloads\\PorcelainInventoryApp--may20\\PorcelainInventoryApp\\AppService\\Interfaces\\Repository\\ICategoryRepository.cs",
+              "RelativeToolTip": "AppService\\Interfaces\\Repository\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T07:25:27.901Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
